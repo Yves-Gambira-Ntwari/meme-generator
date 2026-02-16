@@ -1,4 +1,3 @@
-import Count from "./fetching/Count"
 import MemeMain from "./memeGenerator/MemeMain"
 import "./style.css"
 
